@@ -5,32 +5,26 @@ venv/
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
-# Environment variables / secrets
+# Secrets - never commit API keys
 .env
 .env.*
-!.env.example
+.streamlit/secrets.toml
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
+# Database (created automatically when the app runs)
+database/*
+!database/.gitkeep
 
-# Uploaded resumes / candidate data
+# Uploaded resumes (personal data - never commit)
 resumes/*
 !resumes/.gitkeep
-
-# Generated reports
-reports/*
-!reports/.gitkeep
 
 # Temporary files
 *.tmp
 *.log
 
-# OS files
+# OS / editor files
 .DS_Store
 Thumbs.db
-
-# VS Code
 .vscode/

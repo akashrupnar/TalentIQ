@@ -1,0 +1,16 @@
+Data Analyst (Fresher)
+
+Responsibilities
+- Collect, clean and analyse business data
+- Build dashboards and reports in Power BI or Tableau
+- Write SQL queries to extract data from MySQL or PostgreSQL databases
+- Perform exploratory data analysis (EDA) in Python using Pandas and NumPy
+- Present insights to the team using clear data visualization
+
+Requirements
+- Graduate in Engineering, Statistics, Mathematics or a related field
+- Good knowledge of SQL, Excel and Python
+- Understanding of statistics
+- Experience with Matplotlib, Seaborn or Plotly
+- Good communication skills and teamwork
+- Knowledge of Git is a plus

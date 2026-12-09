@@ -1,0 +1,25 @@
+AI Research Intern
+
+About the role
+We are looking for an AI Research Intern to support faculty research and build AI tools for teaching and automation.
+
+Responsibilities
+- Assist with AI, Generative AI and Agentic AI research: literature review, data collection, experiment design, coding and analysis
+- Design, develop and test AI prototypes and web interfaces
+- Build tools using LLM APIs, prompt engineering and retrieval-augmented generation (RAG)
+- Automate administrative processes using AI
+- Document code, datasets and workflows
+- Provide basic support for computer networks and computer hardware
+
+Requirements
+- Final year student in Computer Science, Data Science, AI/ML, Statistics, Electronics or a related field
+- Strong Python programming and knowledge of data structures
+- Experience building prototypes and web apps (for example with Streamlit or Flask)
+- Knowledge of machine learning, statistics and data analysis
+- Good written and oral communication in English
+- Interest in a research career
+
+Nice to have
+- Experience with multi-agent frameworks such as LangChain, LangGraph or CrewAI
+- Vector databases and embeddings
+- Cloud deployment, Git and GitHub
